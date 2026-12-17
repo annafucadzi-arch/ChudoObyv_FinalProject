@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0411\u0414\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u041F\u0440\u043E\u0435\u043A\u0442\\ChudoObyv\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75A94603-C38E-4FE2-BF47-56D3CB584BCE}|ChudoObyv\\ChudoObyv.csproj|c:\\users\\user\\onedrive\\desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0431\u0434\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u043F\u0440\u043E\u0435\u043A\u0442\\chudoobyv\\chudoobyv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{75A94603-C38E-4FE2-BF47-56D3CB584BCE}|ChudoObyv\\ChudoObyv.csproj|solutionrelative:chudoobyv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75A94603-C38E-4FE2-BF47-56D3CB584BCE}|ChudoObyv\\ChudoObyv.csproj|c:\\users\\user\\onedrive\\desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0431\u0434\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u043F\u0440\u043E\u0435\u043A\u0442\\chudoobyv\\chudoobyv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75A94603-C38E-4FE2-BF47-56D3CB584BCE}|ChudoObyv\\ChudoObyv.csproj|solutionrelative:chudoobyv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0411\u0414\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u041F\u0440\u043E\u0435\u043A\u0442\\ChudoObyv\\ChudoObyv\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ChudoObyv\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0411\u0414\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u041F\u0440\u043E\u0435\u043A\u0442\\ChudoObyv\\ChudoObyv\\MainWindow.xaml",
+              "RelativeToolTip": "ChudoObyv\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T14:40:44.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0411\u0414\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u041F\u0440\u043E\u0435\u043A\u0442\\ChudoObyv\\ChudoObyv\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChudoObyv\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\life\\college\\3 \u043A\u0443\u0440\u0441\\\u0411\u0414\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439\u041F\u0440\u043E\u0435\u043A\u0442\\ChudoObyv\\ChudoObyv\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ChudoObyv\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAIwIgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T14:40:36.342Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

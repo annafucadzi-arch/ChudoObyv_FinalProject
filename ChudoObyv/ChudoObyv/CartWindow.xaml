@@ -1,0 +1,83 @@
+﻿<Window x:Class="ChudoObyv.CartWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ChudoObyv"
+        mc:Ignorable="d"
+        Background="#FFFFFF"
+        FontFamily="Calibri"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Title="Чудо Обувь — Корзина" Height="600" Width="900">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#D2F6E7" Padding="18,10">
+            <StackPanel Orientation="Horizontal">
+                <Image Source="/Resources/logo.png" Height="48" Stretch="Uniform"/>
+                <TextBlock Text="Корзина и оформление заказа"
+                           FontSize="20" FontWeight="Bold"
+                           VerticalAlignment="Center"
+                           Margin="16,0,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <ListView x:Name="CartListView"
+                  Grid.Row="1"
+                  Margin="20"
+                  FontSize="14">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Товар" Width="330"
+                                    DisplayMemberBinding="{Binding ProductDisplay}"/>
+                    <GridViewColumn Header="Размер" Width="80"
+                                    DisplayMemberBinding="{Binding SizeDisplay}"/>
+                    <GridViewColumn Header="Кол-во" Width="70"
+                                    DisplayMemberBinding="{Binding Quantity}"/>
+                    <GridViewColumn Header="Цена за ед." Width="130"
+                                    DisplayMemberBinding="{Binding UnitPriceDisplay}"/>
+                    <GridViewColumn Header="Сумма" Width="130"
+                                    DisplayMemberBinding="{Binding TotalDisplay}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <Border Grid.Row="2" Background="#D2F6E7" Padding="18,12">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="TotalText"
+                               FontSize="18" FontWeight="Bold"
+                               VerticalAlignment="Center"/>
+                    <Button Content="Удалить выбранную позицию"
+                            FontSize="13" Padding="14,6"
+                            Margin="22,0,0,0"
+                            Click="RemoveSelectedButton_Click"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button Content="Отмена"
+                            FontSize="14" Padding="18,8"
+                            Margin="0,0,10,0"
+                            Click="CancelButton_Click"/>
+                    <Button x:Name="ConfirmButton"
+                            Content="Подтвердить заказ"
+                            Background="#70B2AF"
+                            Foreground="White"
+                            FontSize="14" FontWeight="Bold"
+                            Padding="20,8"
+                            Click="ConfirmButton_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
